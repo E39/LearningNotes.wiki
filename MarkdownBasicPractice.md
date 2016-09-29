@@ -65,7 +65,6 @@ console.log(a.__proto__.constructor);
 <font face="微软雅黑" color="blue" size="4">**inline方式：**</font>  
 `![](http://www.ikea.com/ms/zh_CN/img/2015_img/homepage/hpfu_how/Services2.jpg)`  
 ![](http://www.ikea.com/ms/zh_CN/img/2015_img/homepage/hpfu_how/Services2.jpg)  
-
 <font face="微软雅黑" color="blue" size="4">**Refrence方式：**</font>  
 `![][r1_url]
 [r1_url]:http://www.ikea.com/ms/img/header/logo.gif `
@@ -83,4 +82,3 @@ console.log(a.__proto__.constructor);
 
 ![][1]
 [1]:http://latex.codecogs.com/gif.latex?\prod(n_{i})+1  
-
